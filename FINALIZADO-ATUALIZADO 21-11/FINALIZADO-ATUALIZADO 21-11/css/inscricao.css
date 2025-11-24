@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/chunkfive');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GERAL */
+body {
+  background-color: #d8efed;
+  font-family: Arial, sans-serif;
+  padding-bottom: 40px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* HEADER */
+header {
+  background: #344a55;
+  text-align: center;
+  padding: 1.5rem;
+  color: white;
+  position: relative;
+}
+
+.titulo1 {
+  font-family: "ChunkFive", serif;
+  color: #344a55;
+  margin-bottom: 25px;
+  margin-top: 15px;
+  font-size: 1.9rem;
+  text-align: center;
+}
+
+.logosenai {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.logosenai img {
+  width: 120px;
+}
+
+/* NAVBAR */
+.navbar {
+  margin: 20px auto;
+  width: 30%;
+  background: #72928f;
+  text-align: center;
+  border-radius: 20px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 1rem;
+}
+
+nav a {
+  padding: 10px;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+}
+
+/* FORM */
+.form-container {
+  background: #CBE6E3;
+  width: 50%;
+  margin: 42px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px; /* espaço maior abaixo do input */
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+label {
+  display: block;        /* garante que cada label fique em linha separada */
+  margin-bottom: 8px;    /* espaço entre o texto e o input */
+  font-weight: bold;     /* opcional, deixa o texto mais destacado */
+}
+
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #6e6e6e;
+  color: wh;
+  border: none;
+  margin-top: 20px;
+  font-weight: bold;
+  border-radius: 6px;
+
+}
+
+button:hover {
+  background: #72928f;
+}
+
+.message {
+  color: red;
+  font-size: 0.9em;
+}
+
+.success {
+  border-color: green;
+}
+
+.error {
+  border-color: red;
+}
+
+input,
+select {
+  display: block;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 5px 10px;
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  margin-top: 20%;
+  gap: 8px;         
+}
+.termos-centro {
+  display: flex;
+  justify-content: center;   /* centraliza horizontalmente */
+  align-items: center;       /* alinha verticalmente */
+  margin-top: 15px;
+}
+
+.checkbox-label {
+  display: flex;             /* deixa checkbox e texto lado a lado */
+  flex-direction: row;       /* garante a linha */
+  align-items: center;       /* alinhamento vertical */
+  gap: 8px;                  /* espaço entre checkbox e texto */
+  white-space: nowrap;       /* impede quebra de linha no texto */
+  font-size: 1rem;
+}
+
+
+
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+  .navbar {
+    width: 90%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  nav a {
+    display: block;
+    width: 100%;
+  }
+
+  .form-container {
+    width: 90%;
+  }
+
+  .logosenai {
+    position: static;
+    transform: none;
+    margin-bottom: 15px;
+  }
+}
+
+
+footer {
+  bottom: 0;           
+  left: 0;
+  width: 100%;          
+  background: #344a55;
+  padding: 15px 0;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  font-family: sans-serif;
+  color: white;
+  z-index: 9999;     
+  margin-top: 10%;  
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+footer .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+footer a img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+footer a:hover img {
+  opacity: 1;
+}

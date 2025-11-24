@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>INSCRIÇÃO</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' href='css/inscricao.css'>
+    <link href="https://fonts.cdnfonts.com/css/chunkfive" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logosenai">
+            <img src="imagens/SENAI_branca.png">
+        </div>
+        <h1>APERFEIÇOAMENTO EM<br>LIDERANÇA E GESTÃO DE EQUIPES</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="explorandoocurso.html">Explorando</a></li>
+            <li><a href="inscricao.html">Inscrição</a></li>
+        </ul>
+    </nav>
+
+    <main class="formulario">
+        <div class="form-container">
+            <h2 class="titulo1">INSCRIÇÃO!</h2>
+
+            <form id="cadastro-form">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+                <small id="nome-msg" class="message"></small>
+
+                <label for="nascimento">Data de nascimento:</label>
+                <input type="date" id="nascimento" name="nascimento">
+                <small id="nascimento-msg" class="message"></small>
+
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
+                <small id="cpf-msg" class="message"></small>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email">
+                <small id="email-msg" class="message"></small>
+
+                <div class="termos-centro">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="termos">
+                        Aceito os termos
+                    </label>
+                </div>
+
+                <small id="termos-msg" class="message"></small>
+
+
+                <button type="submit">INSCRIÇÃO</button>
+            </form>
+        </div>
+
+
+
+    </main>
+    <footer>
+        <p>© 2025 SENAI UBÁ - Todos os direitos reservados</p>
+        <div class="social">
+            <a href="#">
+                <img src="imagens/logo instagram.png" alt="Instagram">
+                Instagram
+            </a>
+            <a href="#">
+                <img src="imagens/logo whatzap.png" alt="WhatsApp">
+                (32) 3541-2752
+            </a>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

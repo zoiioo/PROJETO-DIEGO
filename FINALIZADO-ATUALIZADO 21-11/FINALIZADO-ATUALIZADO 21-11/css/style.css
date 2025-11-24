@@ -1,0 +1,204 @@
+/* ================================
+   FONTES
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/chunkfive');
+
+/* ================================
+   RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   GERAL
+================================ */
+body {
+  background-color: #d8efed;
+  color: #000;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding-bottom: 40px;
+
+
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================
+   HEADER
+================================ */
+header {
+  background: #344a55;
+  text-align: center;
+  padding: 1.5rem;
+  color: white;
+  position: relative;
+}
+
+.logosenai {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.logosenai img {
+  width: 120px;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  margin: 20px auto;
+  width: 30%;
+  background: #72928f;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 1rem;
+}
+
+nav a {
+  padding: 10px;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+  border-radius: 40%;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #055160;
+}
+
+/* ================================
+   CAROUSEL
+================================ */
+.carousel img {
+  width: 100%;
+  height: auto;
+}
+
+/* ================================
+   TEXTOS DO MAIN
+================================ */
+.tituloprincipal,
+.titulosegundo {
+  font-family: "ChunkFive", serif;
+  color: #344a55;
+  margin-left: 9%;
+  margin-top: 30px;
+  font-size: 1.9rem;
+}
+
+.primeiroparagrafo,
+.segundoparagrafo {
+  margin-left: 15%;
+  margin-right: 17%;
+  font-family: 'League Spartan', sans-serif;
+  font-size: 1.5rem;
+  border-bottom: 3px solid black;
+  border-right: 3px solid black;
+  padding: 10px;
+  margin-bottom: 7%;
+  display: inline-block;
+}
+
+footer {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #344a55;
+  padding: 15px 0;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  font-family: sans-serif;
+  color: white;
+  z-index: 9999;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+footer .social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+footer a img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+footer a:hover img {
+  opacity: 1;
+}
+
+
+/* ================================
+   RESPONSIVIDADE (igual inscrição)
+================================ */
+@media (max-width: 768px) {
+
+  .navbar {
+    width: 90%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  nav a {
+    display: block;
+    width: 100%;
+  }
+
+  .logosenai {
+    position: static;
+    transform: none;
+    margin-bottom: 15px;
+  }
+
+  .tituloprincipal,
+  .titulosegundo {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .primeiroparagrafo,
+  .segundoparagrafo {
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%;
+  }
+
+  .todorotape {
+    flex-direction: column;
+  }
+}
